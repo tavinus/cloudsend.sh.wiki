@@ -75,7 +75,7 @@ In all the globbing examples previously in this chapter we have selected to use 
 
 Sometimes that is not enough. You are downloading multiple files and maybe you want to save them in a different subdirectory or create the saved file names differently. curl, of course, has a solution for these situations as well: output file name variables.
 
-Each "glob" used in a URL gets a separate variable. They are referenced as `'#[num]'` - that means the single letter '#' followed by the glob number which starts with 1 for the first glob and ends with the last glob.
+Each "glob" used in a URL gets a separate variable. They are referenced as `'#[num]'` - that means the single letter `'#'` followed by the glob number which starts with 1 for the first glob and ends with the last glob.
 
 Save the main pages of two different sites:
 ```
