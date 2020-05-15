@@ -1,4 +1,5 @@
-`cloudsend.sh` uses **Globbing for input** the same way the curl reference below shows **Globbing for URL**.  
+`cloudsend.sh` uses **Globbing for input** the same way  
+the curl reference below shows **Globbing for URL**.  
   
 Please note that while `curl` **DISABLES** globbing with `-g`,  
 `cloudsend.sh` **ENABLES** globbing with `-g`.  
