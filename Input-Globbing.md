@@ -4,7 +4,7 @@ the curl reference below shows **Globbing for URL**.
 Please note that while `curl` **DISABLES** globbing with `-g`,  
 `cloudsend.sh` **ENABLES** globbing with `-g`.  
   
-*Just adjust the logic to your needs.*  
+*Just adjust the logic of how gobbling works to your selection needs.*  
 
 ---
  
