@@ -1,3 +1,9 @@
+Cloudsend.sh uses Globbing for input data the same way the curl reference below shows globbing for URL data.  
+  
+Just adjust the logic to your needs.  
+
+---
+ 
 # URL globbing
 Based on [curl's reference](https://ec.haxx.se/cmdline/cmdline-globbing).
 
