@@ -1,4 +1,4 @@
-Cloudsend.sh uses Globbing for input data the same way the curl reference below shows globbing for URL data.  
+`cloudsend.sh` uses **Globbing for input** the same way the curl reference below shows **Globbing for URL**.  
   
 Just adjust the logic to your needs.  
 
@@ -11,8 +11,8 @@ At times you want to get a range of URLs that are mostly the same, with only a s
   
 The globbing uses the reserved symbols `[]` and `{}` for this, symbols that normally cannot be part of a legal URL (except for numerical IPv6 addresses but curl handles them fine anyway).  
   
-Please note that while `curl` **DISABLES** gobbling with `-g`,  
-`cloudsend.sh` **ENABLES** gobbling with `-g`.  
+Please note that while `curl` **DISABLES** globbing with `-g`,  
+`cloudsend.sh` **ENABLES** globbing with `-g`.  
   
 When using `[]` or `{}` sequences when invoked from a command line prompt, you probably have to put the full URL within double quotes to avoid the shell from interfering with it. This also goes for other characters treated special, like for example `'&'`, `'?'` and `'*'`.  
   
