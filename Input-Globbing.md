@@ -9,7 +9,7 @@ Please note that while `curl` **DISABLES** globbing with `-g`,
 ---
  
 # URL globbing
-Based on [curl's reference](https://ec.haxx.se/cmdline/urls/globbing.html).
+Based on [curl's reference](https://ec.haxx.se/usingcurl/uploads.html?highlight=globbing#globbing).
 
 At times you want to get a range of URLs that are mostly the same, with only a small portion of it changing between the requests. Maybe it is a numeric range or maybe a set of names. curl offers **"globbing"** as a way to specify many URLs like that easily.  
   
